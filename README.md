@@ -4,7 +4,9 @@ Dashboard interativo de análise comercial desenvolvido como atividade do curso 
 
 ## Acesso ao dashboard
 
-Publicação no GitHub Pages: pendente. Esta seção deverá receber o endereço definitivo após a publicação.
+**[Acessar o dashboard publicado](https://dougvnascimento.github.io/porsche-sales-dashboard/)**
+
+[Repositório do projeto](https://github.com/dougvnascimento/porsche-sales-dashboard)
 
 ## Objetivo e perguntas de negócio
 
@@ -57,11 +59,21 @@ Abra `index.html` em um navegador moderno. Não é necessário instalar dependê
 
 ## Validação e evidências
 
-A versão standalone foi aberta e testada localmente no Microsoft Edge pelo autor. A publicação e os testes no GitHub Pages ainda estão pendentes. Após publicar, serão adicionados prints da visão geral e de um filtro aplicado.
+A versão standalone foi testada localmente no Microsoft Edge e, em 29/12/2026, publicada no GitHub Pages. O autor confirmou o carregamento da página, imagem, indicadores, gráficos, filtros, limpeza dos filtros e acesso em janela anônima.
+
+### Visão geral — sem cancelamentos
+
+![Dashboard geral](evidencias/dashboard-geral.png)
+
+### Visão filtrada — ano-modelo 2024
+
+![Dashboard filtrado](evidencias/dashboard-filtrado.png)
+
+O recorte apresenta 29 registros em 27 cidades, valor exibido de US$ 4.740.800 e ticket médio de US$ 163.476. Os modelos 911 Dakar e Macan GTS empatam na liderança com três registros cada. O recorte representa 31,2% dos registros e aproximadamente 38,9% do valor sem cancelamentos.
 
 ## Privacidade e identidade visual
 
-Projeto educacional independente, sem vínculo oficial com a Porsche. A referência visual é o site oficial da marca; o banner foi gerado por IA. Antes da publicação, é necessário confirmar a autorização para divulgar os dados comerciais, mesmo sem nomes pessoais, pois os dados incorporados ao HTML são acessíveis aos visitantes.
+Projeto educacional independente, sem vínculo oficial com a Porsche. A referência visual é o site oficial da marca; o banner foi gerado por IA. É necessário confirmar a autorização para divulgar os dados comerciais, mesmo sem nomes pessoais, pois os dados incorporados ao HTML são acessíveis aos visitantes.
 
 ## Autor
 
